@@ -1,4 +1,11 @@
 <details>
+<summary><strong>2026-11-29</strong> at <code>2026-11-29 06:45:00</code></summary>
+
+> Use the right tool for the job. Avoid over-engineering simple solutions.
+
+</details>
+
+<details>
 <summary><strong>2026-11-28</strong> at <code>2026-11-28 07:12:24</code></summary>
 
 > Refactor regularly. Technical debt compounds like financial debt.
