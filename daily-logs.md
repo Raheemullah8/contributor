@@ -1,4 +1,11 @@
 <details>
+<summary><strong>2026-12-08</strong> at <code>2026-12-08 10:31:29</code></summary>
+
+> Always write tests. Untested code is legacy code by default.
+
+</details>
+
+<details>
 <summary><strong>2026-12-07</strong> at <code>2026-12-07 07:22:55</code></summary>
 
 > Document your code. Unclear code wastes more time than it saves.
