@@ -1,4 +1,11 @@
 <details>
+<summary><strong>2026-12-20</strong> at <code>2026-12-20 04:28:32</code></summary>
+
+> Use the right tool for the job. Avoid over-engineering simple solutions.
+
+</details>
+
+<details>
 <summary><strong>2026-12-19</strong> at <code>2026-12-19 04:39:29</code></summary>
 
 > Automate repetitive tasks. Let machines do what they're good at.
